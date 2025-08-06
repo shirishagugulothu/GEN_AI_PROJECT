@@ -4,16 +4,14 @@ import json
 import logging
 import requests # type: ignore
 import time
-from huggingface_hub import InferenceClient # type: ignore
-from keys import huggingface_token  # Ensure you have a keys.py file with your Hugging Face token
+from huggingface_hub import InferenceClient # type: ignore  
 
 # Set up logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # Set Hugging Face token as environment variable
-os.environ["HF_TOKEN"] = huggingface_token
-HF_TOKEN = os.environ.get("HF_TOKEN")
+HF_TOKEN = os.environ.get("HUGGINGFACE_HUB_TOKEN")
 
 def get_llm_response(messages, model_name="mistralai/Mistral-7B-Instruct-v0.2", max_length=1024, temperature=0.7):
     """
