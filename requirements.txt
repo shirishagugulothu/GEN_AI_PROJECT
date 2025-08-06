@@ -1,0 +1,14 @@
+# Core dependencies
+streamlit>=1.24.0
+huggingface-hub>=0.16.4
+textwrap3>=0.9.2
+
+# Additional dependencies
+python-dotenv>=1.0.0
+requests>=2.31.0
+tqdm>=4.65.0
+pydantic>=2.0.0
+
+# Optional dependencies for enhanced functionality
+markdown>=3.4.3
+datetime>=5.1
